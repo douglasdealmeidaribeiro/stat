@@ -185,7 +185,7 @@
     const node = document.getElementById("site-footer");
     if (!node) return;
     node.innerHTML = `<div class="footer-inner">
-      <div><strong>Estatística para Tomada de Decisão Empresarial</strong><p>Portal estático educacional para GitHub Pages.</p></div>
+      <div><strong>Estatística para Tomada de Decisão Empresarial</strong><p>Desenvolvido pelo Professor Douglas de Almeida Ribeiro para apoiar o ensino e a aprendizagem por meio de conceitos, exemplos e simulações interativas.</p></div>
       <div class="footer-links"><a href="${root}curso.html">Curso</a><a href="${root}exercicios.html">Exercícios</a><a href="${root}projeto-final.html">Projeto final</a><a href="${root}sobre.html">Sobre</a></div>
     </div>`;
   }
