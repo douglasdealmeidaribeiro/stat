@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projeto final | Estatística Empresarial</title>
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+  </head>
+  <body data-page="projeto">
+    <header id="site-header" class="site-header"></header>
+    <main class="page-shell">
+      <section class="page-hero">
+        <p class="eyebrow">Projeto final</p>
+        <h1>Análise estatística de uma operação comercial</h1>
+        <p>Use a base fictícia da Vértice Commerce para construir uma recomendação gerencial sobre vendas, canais, satisfação, entrega e reclamações.</p>
+      </section>
+      <section class="content-layout">
+        <aside class="progress-panel">
+          <h2>Base de dados</h2>
+          <p>Arquivo CSV incluído no projeto com 30 registros empresariais fictícios.</p>
+          <a class="button button--primary" href="data/projeto-vendas.csv" download>Baixar CSV</a>
+        </aside>
+        <div class="rich-content">
+          <h2>Entrega esperada</h2>
+          <ol class="task-list">
+            <li>Classifique as variáveis da base.</li>
+            <li>Monte tabelas de frequência para região, canal e reclamações.</li>
+            <li>Crie gráficos para comparar ticket médio, satisfação e prazo de entrega.</li>
+            <li>Calcule medidas descritivas para vendas, ticket e satisfação.</li>
+            <li>Investigue correlação ou regressão entre satisfação, prazo e vendas.</li>
+            <li>Construa um intervalo de confiança para ticket médio ou proporção de reclamações.</li>
+            <li>Realize um teste de hipótese com justificativa gerencial.</li>
+            <li>Determine o tamanho de amostra para uma próxima pesquisa.</li>
+            <li>Conclua com uma recomendação executiva objetiva.</li>
+          </ol>
+          <h2>Prévia da base fictícia</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Mês</th><th>Região</th><th>Canal</th><th>Vendas</th><th>Ticket médio</th><th>Satisfação</th><th>Prazo</th><th>Reclamações</th></tr></thead>
+              <tbody id="project-data-preview"></tbody>
+            </table>
+          </div>
+          <div class="decision-note">
+            <h2>Critério de avaliação</h2>
+            <p>Uma boa entrega não apenas calcula: ela explica o que os números sugerem, quais riscos existem e qual decisão a empresa deveria tomar.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script src="assets/js/estatistica.js"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/simuladores.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

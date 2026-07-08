@@ -1,0 +1,142 @@
+@media (max-width: 1020px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .hero__visual {
+    min-height: 420px;
+  }
+
+  .module-grid,
+  .three-columns,
+  .info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 780px) {
+  .nav {
+    min-height: 64px;
+  }
+
+  .brand span {
+    max-width: 200px;
+    font-size: 0.94rem;
+  }
+
+  .nav__toggle {
+    display: inline-grid;
+    place-items: center;
+  }
+
+  .nav__links {
+    position: fixed;
+    inset: 64px 0 auto 0;
+    display: none;
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 14px 16px 18px;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+    box-shadow: var(--shadow);
+  }
+
+  .nav.is-open .nav__links {
+    display: grid;
+  }
+
+  .dropdown__button {
+    width: 100%;
+    text-align: left;
+  }
+
+  .dropdown__menu {
+    position: static;
+    width: 100%;
+    max-height: 50vh;
+    box-shadow: none;
+    margin-top: 6px;
+  }
+
+  .hero {
+    width: min(100% - 24px, var(--max));
+    gap: 24px;
+    padding-top: 36px;
+  }
+
+  .hero__visual {
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section,
+  .page-shell {
+    width: min(100% - 24px, var(--max));
+    padding: 42px 0;
+  }
+
+  .module-grid,
+  .three-columns,
+  .info-grid,
+  .formula-grid,
+  .simulator__grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .band {
+    padding: 42px 12px;
+  }
+
+  .final-call,
+  .footer-inner,
+  .topic-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .outline-item {
+    grid-template-columns: 38px 1fr;
+  }
+
+  .outline-item .button {
+    grid-column: 1 / -1;
+  }
+
+  .topic-block,
+  .simulator {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 440px) {
+  .hero__content h1,
+  .page-hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .metric-card strong {
+    font-size: 1.8rem;
+  }
+
+  .mini-chart {
+    min-height: 130px;
+  }
+}
